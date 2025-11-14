@@ -21,7 +21,7 @@
     "format:check": "prettier --check \"**/*.{ts,tsx,js,jsx,json,md}\""
   },
   "dependencies": {
-    "@prisma/client": "^5.0.0",
+    "@prisma/client": "^6.19.0",
     "@reown/appkit": "latest",
     "@reown/appkit-adapter-wagmi": "latest",
     "next": "14.0.0",
